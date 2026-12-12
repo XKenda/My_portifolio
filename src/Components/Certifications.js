@@ -1,5 +1,5 @@
 import { FiArrowUpRight } from "react-icons/fi";
-import { certifications } from "../data/portfolio";
+import { certifications, otherCertifications } from "../data/portfolio";
 import Reveal from "./Reveal";
 
 function Certifications() {
@@ -25,6 +25,12 @@ function Certifications() {
             </article>
           ))}
         </div>
+        <p className="certification-other">
+          <span>Also completed, outside development:</span>{" "}
+          {otherCertifications
+            .map(({ title, provider }) => `${title} (${provider})`)
+            .join(" · ")}
+        </p>
         <a
           className="certification-link"
           href="https://drive.google.com/drive/folders/14rup8yHCWtIRWNeWgdcLHv8NAyu9vFD0?usp=drive_link"

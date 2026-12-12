@@ -11,7 +11,8 @@ test("renders portfolio sections and verified project links", () => {
   ).toBeInTheDocument();
   expect(screen.getByRole("heading", { name: /built with purpose/i })).toBeInTheDocument();
   expect(screen.getAllByText(/Modern Academy in Maadi/)).not.toHaveLength(0);
-  expect(screen.getAllByText(/participation not confirmed/i)).toHaveLength(2);
+  expect(screen.getAllByText(/offer received/i)).toHaveLength(2);
+  expect(screen.queryByText(/participation not confirmed/i)).not.toBeInTheDocument();
   expect(screen.queryByText(/Classroom Frontend/i)).not.toBeInTheDocument();
 
   const projectLink = screen.getAllByRole("link", { name: /source/i })[0];
@@ -45,8 +46,10 @@ test("renders portfolio sections and verified project links", () => {
     name: "Back-End Web Development Diploma (Node.js)",
   })).toBeInTheDocument();
   expect(screen.getByRole("heading", { name: "React Web Design Training" })).toBeInTheDocument();
-  expect(screen.getByRole("heading", { name: "Digital Marketing Certification" })).toBeInTheDocument();
-  expect(screen.getByRole("heading", { name: "Inbound Sales Certification" })).toBeInTheDocument();
-  expect(screen.getByRole("heading", { name: "Basics of Pricing" })).toBeInTheDocument();
+  expect(
+    screen.queryByRole("heading", { name: "Digital Marketing Certification" })
+  ).not.toBeInTheDocument();
+  expect(screen.getByText(/Also completed, outside development/i)).toBeInTheDocument();
+  expect(screen.getByText(/Digital Marketing Certification \(HubSpot Academy\)/)).toBeInTheDocument();
   expect(screen.getAllByText("SOLID Principles")).toHaveLength(1);
 });

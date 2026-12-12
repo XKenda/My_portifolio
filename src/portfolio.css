@@ -1494,6 +1494,20 @@ textarea:focus-visible {
   line-height: 1.7;
 }
 
+.certification-other {
+  max-width: 760px;
+  margin: 22px 0 0;
+  color: var(--dim);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.01em;
+  line-height: 1.9;
+}
+
+.certification-other span {
+  color: var(--muted);
+}
+
 .certification-link {
   display: inline-flex;
   min-height: 44px;

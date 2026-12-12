@@ -153,27 +153,12 @@ export const certifications = [
     description:
       "Successfully completed a React Web Design training program, gaining practical experience in designing and developing web interfaces using React.",
   },
-  {
-    title: "Digital Marketing Certification",
-    provider: "HubSpot Academy",
-    date: "June 2026",
-    description:
-      "Demonstrated knowledge of digital marketing practices, including SEO-friendly content creation, website optimization, social media strategy, video marketing, advertising, and measuring marketing performance.",
-  },
-  {
-    title: "Inbound Sales Certification",
-    provider: "HubSpot Academy",
-    date: "August 2026",
-    description:
-      "Demonstrated knowledge of the Inbound Sales Methodology, including identifying, connecting with, exploring the needs of, and advising potential buyers.",
-  },
-  {
-    title: "Basics of Pricing",
-    provider: "Teachable Course / Dr. Ehab Mesallum",
-    date: "July 2026",
-    description:
-      "Completed the Basics of Pricing course, covering foundational concepts and practices related to pricing.",
-  },
+];
+
+export const otherCertifications = [
+  { title: "Digital Marketing Certification", provider: "HubSpot Academy", date: "June 2026" },
+  { title: "Inbound Sales Certification", provider: "HubSpot Academy", date: "August 2026" },
+  { title: "Basics of Pricing", provider: "Teachable / Dr. Ehab Mesallum", date: "July 2026" },
 ];
 
 export const journey = [
