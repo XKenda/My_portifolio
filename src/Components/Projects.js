@@ -2,7 +2,7 @@ import { FiArrowUpRight, FiGithub } from "react-icons/fi";
 import { projects } from "../data/portfolio";
 import Reveal from "./Reveal";
 
-function ProjectArtwork({ project }) {
+function ProjectArtwork({ project, number }) {
   if (project.image) {
     return (
       <div className="project-image-wrap">
@@ -14,7 +14,7 @@ function ProjectArtwork({ project }) {
 
   return (
     <div className={`project-art project-art-${project.visual}`} aria-hidden="true">
-      <span className="art-index">{project.number} / PROJECT</span>
+      <span className="art-index">{number} / PROJECT</span>
       <span className="art-orbit" />
       <span className="art-glyph">{project.visual === "api" ? "{ }" : "✳"}</span>
       <span className="art-bottom-label">
@@ -40,16 +40,19 @@ function Projects() {
           </p>
         </div>
         <div className="projects-grid">
-          {projects.map((project, index) => (
+          {projects.map((project, index) => {
+            const number = String(index + 1).padStart(2, "0");
+
+            return (
             <article
               className={`project-card${index === 0 ? " project-card-featured" : ""}`}
               key={project.name}
             >
-              <ProjectArtwork project={project} />
+              <ProjectArtwork project={project} number={number} />
               <div className="project-body">
                 <div className="project-title-line">
                   <div>
-                    <span className="project-number">{project.number}</span>
+                    <span className="project-number">{number}</span>
                     <h3>{project.name}</h3>
                   </div>
                   {project.status && (
@@ -76,7 +79,8 @@ function Projects() {
                 </div>
               </div>
             </article>
-          ))}
+            );
+          })}
         </div>
       </div>
     </Reveal>

@@ -14,7 +14,6 @@ export const navigation = [
 
 export const projects = [
   {
-    number: "01",
     name: "AI-SaaS",
     status: "Completed",
     description:
@@ -25,7 +24,6 @@ export const projects = [
     visual: "ai",
   },
   {
-    number: "02",
     name: "Movie Project",
     status: "Completed",
     description:
@@ -37,7 +35,6 @@ export const projects = [
     visual: "movie",
   },
   {
-    number: "03",
     name: "Restaurant App",
     status: "In progress",
     description:
@@ -47,7 +44,6 @@ export const projects = [
     visual: "restaurant",
   },
   {
-    number: "05",
     name: "To-Do List API",
     status: "In progress",
     description:
@@ -57,7 +53,6 @@ export const projects = [
     visual: "api",
   },
   {
-    number: "06",
     name: "E-Commerce Application",
     description:
       "A React storefront that loads product data from the Fake Store API, supports category filtering and product details, and uses Redux Toolkit to manage the shopping cart.",
