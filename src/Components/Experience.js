@@ -24,7 +24,7 @@ function Experience() {
                 <p className="offer-role">{offer.role}</p>
                 <p className="offer-dates">{offer.dates}</p>
               </div>
-              <span className="offer-note">Participation not confirmed</span>
+              <span className="offer-note">Offer received</span>
             </article>
           ))}
         </div>
