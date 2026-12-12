@@ -1,18 +1,15 @@
 {
   "files": {
-    "main.css": "/My_portifolio/static/css/main.f68a0645.css",
-    "main.js": "/My_portifolio/static/js/main.90912bf7.js",
-    "static/js/453.9cf6dd8c.chunk.js": "/My_portifolio/static/js/453.9cf6dd8c.chunk.js",
+    "main.css": "/My_portifolio/static/css/main.f03704e5.css",
+    "main.js": "/My_portifolio/static/js/main.81027148.js",
+    "static/js/206.52668b76.chunk.js": "/My_portifolio/static/js/206.52668b76.chunk.js",
     "static/media/movieProject.png": "/My_portifolio/static/media/movieProject.2804286343c6fb10749d.png",
     "static/media/E-commerce.png": "/My_portifolio/static/media/E-commerce.bf3aec7b3ec4b4db7eaa.png",
     "static/media/resume.pdf": "/My_portifolio/static/media/resume.93fdc60056de7a1cffa8.pdf",
-    "index.html": "/My_portifolio/index.html",
-    "main.f68a0645.css.map": "/My_portifolio/static/css/main.f68a0645.css.map",
-    "main.90912bf7.js.map": "/My_portifolio/static/js/main.90912bf7.js.map",
-    "453.9cf6dd8c.chunk.js.map": "/My_portifolio/static/js/453.9cf6dd8c.chunk.js.map"
+    "index.html": "/My_portifolio/index.html"
   },
   "entrypoints": [
-    "static/css/main.f68a0645.css",
-    "static/js/main.90912bf7.js"
+    "static/css/main.f03704e5.css",
+    "static/js/main.81027148.js"
   ]
 }
